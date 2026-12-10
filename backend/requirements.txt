@@ -1,0 +1,8 @@
+# BridgeMaker Backend Requirements
+# The BridgeMaker Python Backend runs entirely on Python 3.8+ Standard Library
+# (http.server, json, os, sys, urllib.parse).
+# No external pip dependencies are required to run the server.
+
+# Optional development packages (if you want hot-reloading or testing):
+# requests>=2.31.0
+# pytest>=8.0.0

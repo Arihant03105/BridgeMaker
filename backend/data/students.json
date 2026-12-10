@@ -1,0 +1,272 @@
+[
+    {
+        "id": "STU1001",
+        "name": "Aarav Sharma",
+        "education": {
+            "degree": "B.Tech",
+            "branch": "Computer Science and Engineering",
+            "college": "IIT Delhi",
+            "yearOfPassing": 2026,
+            "cgpa": 8.7
+        },
+        "targetRole": "AI Engineer",
+        "skills": [
+            {
+                "skill": "Python",
+                "score": 90
+            },
+            {
+                "skill": "TensorFlow",
+                "score": 85
+            },
+            {
+                "skill": "Deep Learning",
+                "score": 88
+            },
+            {
+                "skill": "NLP",
+                "score": 80
+            },
+            {
+                "skill": "PyTorch",
+                "score": 82
+            }
+        ],
+        "projects": [
+            {
+                "projectName": "AI Customer Support Chatbot",
+                "description": "Built a conversational AI chatbot using transformer-based architecture for e-commerce customer support, achieving 92% intent recognition accuracy."
+            },
+            {
+                "projectName": "Image Captioning System",
+                "description": "Developed a CNN-RNN based image captioning model trained on the MS-COCO dataset to auto-generate descriptive captions for images."
+            }
+        ],
+        "assessmentScore": 87
+    },
+    {
+        "id": "STU1002",
+        "name": "Priya Iyer",
+        "education": {
+            "degree": "B.Tech",
+            "branch": "Information Technology",
+            "college": "VIT Vellore",
+            "yearOfPassing": 2025,
+            "cgpa": 8.5
+        },
+        "targetRole": "Data Scientist",
+        "skills": [
+            {
+                "skill": "Python",
+                "score": 88
+            },
+            {
+                "skill": "Statistics",
+                "score": 85
+            },
+            {
+                "skill": "Pandas",
+                "score": 90
+            },
+            {
+                "skill": "SQL",
+                "score": 80
+            },
+            {
+                "skill": "Machine Learning",
+                "score": 82
+            }
+        ],
+        "projects": [
+            {
+                "projectName": "Customer Churn Prediction",
+                "description": "Built a churn prediction model on telecom customer data using logistic regression and random forest, improving retention targeting by 20%."
+            },
+            {
+                "projectName": "Sales Forecasting Dashboard",
+                "description": "Created a time-series forecasting model using ARIMA and integrated results into a Power BI dashboard for monthly sales planning."
+            }
+        ],
+        "assessmentScore": 84
+    },
+    {
+        "id": "STU1003",
+        "name": "Rohan Verma",
+        "education": {
+            "degree": "B.Tech",
+            "branch": "Computer Science and Engineering",
+            "college": "NIT Tiruchirappalli",
+            "yearOfPassing": 2026,
+            "cgpa": 8.2
+        },
+        "targetRole": "Backend Developer",
+        "skills": [
+            {
+                "skill": "Java",
+                "score": 85
+            },
+            {
+                "skill": "Spring Boot",
+                "score": 88
+            },
+            {
+                "skill": "SQL",
+                "score": 82
+            },
+            {
+                "skill": "REST APIs",
+                "score": 90
+            },
+            {
+                "skill": "Docker",
+                "score": 75
+            }
+        ],
+        "projects": [
+            {
+                "projectName": "E-commerce Backend System",
+                "description": "Designed a scalable microservices backend for an e-commerce platform using Spring Boot, MySQL, and Redis caching."
+            },
+            {
+                "projectName": "Real-time Chat Server",
+                "description": "Built a WebSocket-based chat server capable of handling over 1000 concurrent connections with message persistence."
+            }
+        ],
+        "assessmentScore": 81
+    },
+    {
+        "id": "STU1004",
+        "name": "Sneha Reddy",
+        "education": {
+            "degree": "B.Tech",
+            "branch": "Electronics and Communication Engineering",
+            "college": "BITS Pilani",
+            "yearOfPassing": 2025,
+            "cgpa": 8.0
+        },
+        "targetRole": "Data Analyst",
+        "skills": [
+            {
+                "skill": "Excel",
+                "score": 90
+            },
+            {
+                "skill": "SQL",
+                "score": 85
+            },
+            {
+                "skill": "Power BI",
+                "score": 88
+            },
+            {
+                "skill": "Python",
+                "score": 75
+            },
+            {
+                "skill": "Tableau",
+                "score": 80
+            }
+        ],
+        "projects": [
+            {
+                "projectName": "Retail Sales Analysis",
+                "description": "Analyzed two years of retail transaction data to identify seasonal trends and recommend inventory optimizations using Power BI."
+            },
+            {
+                "projectName": "HR Attrition Dashboard",
+                "description": "Built an interactive Tableau dashboard to track and visualize employee attrition patterns across departments."
+            }
+        ],
+        "assessmentScore": 79
+    },
+    {
+        "id": "STU1005",
+        "name": "Arjun Nair",
+        "education": {
+            "degree": "B.Tech",
+            "branch": "Computer Science and Engineering",
+            "college": "IIIT Hyderabad",
+            "yearOfPassing": 2026,
+            "cgpa": 8.9
+        },
+        "targetRole": "Machine Learning Engineer",
+        "skills": [
+            {
+                "skill": "Python",
+                "score": 92
+            },
+            {
+                "skill": "Scikit-learn",
+                "score": 88
+            },
+            {
+                "skill": "MLOps",
+                "score": 78
+            },
+            {
+                "skill": "TensorFlow",
+                "score": 85
+            },
+            {
+                "skill": "Feature Engineering",
+                "score": 83
+            }
+        ],
+        "projects": [
+            {
+                "projectName": "Fraud Detection System",
+                "description": "Built an ML pipeline to detect fraudulent transactions using ensemble models, deployed via a Flask API achieving 95% precision."
+            },
+            {
+                "projectName": "Automated ML Pipeline",
+                "description": "Created an end-to-end MLOps pipeline with CI/CD for automated model retraining using Docker and Airflow."
+            }
+        ],
+        "assessmentScore": 89
+    },
+    {
+        "id": "STU1006",
+        "name": "Kavya Menon",
+        "education": {
+            "degree": "B.Tech",
+            "branch": "Computer Science and Engineering",
+            "college": "SRM Institute of Science and Technology, Chennai",
+            "yearOfPassing": 2025,
+            "cgpa": 7.9
+        },
+        "targetRole": "Web Developer",
+        "skills": [
+            {
+                "skill": "JavaScript",
+                "score": 88
+            },
+            {
+                "skill": "React",
+                "score": 90
+            },
+            {
+                "skill": "Node.js",
+                "score": 82
+            },
+            {
+                "skill": "HTML/CSS",
+                "score": 92
+            },
+            {
+                "skill": "MongoDB",
+                "score": 78
+            }
+        ],
+        "projects": [
+            {
+                "projectName": "Portfolio Builder Platform",
+                "description": "Developed a full-stack MERN application that lets users build, customize, and host personal portfolio websites."
+            },
+            {
+                "projectName": "College Event Management System",
+                "description": "Built a responsive web application for managing college events with real-time registration tracking and notifications."
+            }
+        ],
+        "assessmentScore": 82
+    }
+]

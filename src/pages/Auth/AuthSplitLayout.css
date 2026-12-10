@@ -1,0 +1,517 @@
+/* ==========================================================================
+   BridgeMaker Split Screen Auth Pages (Sign Up & Login)
+   Matching Screenshots 1, 2, 3, 4 exactly
+   ========================================================================== */
+
+.bm-auth-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: stretch;
+  background: #FFFFFF;
+  font-family: var(--font-sans, 'Inter', sans-serif);
+}
+
+/* Left Hero Column (50%) */
+.bm-auth-left {
+  flex: 1;
+  background: linear-gradient(180deg, #F4F8FE 0%, #E9F1FC 100%);
+  padding: 48px 56px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border-right: 1px solid #E2E8F0;
+  position: relative;
+  overflow: hidden;
+}
+
+.bm-auth-left-content {
+  display: flex;
+  flex-direction: column;
+  z-index: 2;
+}
+
+.bm-auth-tag {
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #0062FF;
+  margin-top: 32px;
+  margin-bottom: 12px;
+  display: block;
+}
+
+.bm-auth-left-heading {
+  font-size: 2.75rem;
+  font-weight: 900;
+  color: #0A1E3F;
+  line-height: 1.15;
+  margin-bottom: 16px;
+  letter-spacing: -0.02em;
+}
+
+.bm-auth-left-heading .highlight {
+  color: #0062FF;
+}
+
+.bm-auth-left-desc {
+  font-size: 1rem;
+  color: #475569;
+  line-height: 1.6;
+  margin-bottom: 28px;
+  max-width: 480px;
+}
+
+/* Value Points List */
+.bm-auth-values-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.bm-auth-value-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.bm-auth-val-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.25rem;
+  flex-shrink: 0;
+}
+
+.bm-auth-val-icon.blue { background: #DBEAFE; color: #2563EB; }
+.bm-auth-val-icon.green { background: #D1FAE5; color: #059669; }
+.bm-auth-val-icon.purple { background: #EDE9FE; color: #7C3AED; }
+.bm-auth-val-icon.amber { background: #FEF3C7; color: #D97706; }
+
+.bm-auth-val-title {
+  font-size: 0.9375rem;
+  font-weight: 800;
+  color: #0A1E3F;
+  margin-bottom: 2px;
+}
+
+.bm-auth-val-sub {
+  font-size: 0.8125rem;
+  color: #64748B;
+}
+
+/* Image with Floating Quote */
+.bm-auth-img-wrapper {
+  position: relative;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 12px 30px rgba(11, 30, 61, 0.1);
+  margin-bottom: 28px;
+}
+
+.bm-auth-hero-img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  display: block;
+}
+
+.bm-auth-quote-card {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  background: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(226, 232, 240, 0.9);
+  border-radius: 12px;
+  padding: 12px 16px;
+  max-width: 240px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+.bm-auth-quote-text {
+  font-size: 0.75rem;
+  font-style: italic;
+  font-weight: 600;
+  color: #1E293B;
+  line-height: 1.35;
+  margin-bottom: 4px;
+}
+
+.bm-auth-quote-author {
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: #64748B;
+}
+
+/* Bottom Stats Bar */
+.bm-auth-stats-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 20px;
+  border-top: 1px solid #D5E5F9;
+  z-index: 2;
+}
+
+.bm-auth-stat {
+  display: flex;
+  flex-direction: column;
+}
+
+.bm-auth-stat-num {
+  font-size: 1.25rem;
+  font-weight: 900;
+  color: #0A1E3F;
+  line-height: 1.1;
+}
+
+.bm-auth-stat-lbl {
+  font-size: 0.75rem;
+  color: #64748B;
+}
+
+/* Right Form Column (50%) */
+.bm-auth-right {
+  flex: 1;
+  padding: 48px 64px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background: #FFFFFF;
+  overflow-y: auto;
+}
+
+.bm-auth-top-nav {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-bottom: 32px;
+}
+
+.bm-auth-top-nav span {
+  font-size: 0.875rem;
+  color: #64748B;
+}
+
+.bm-auth-top-btn {
+  padding: 8px 20px;
+  border-radius: 8px;
+  border: 1px solid #D5E5F9;
+  background: #EDF4FE;
+  color: #0062FF;
+  font-size: 0.875rem;
+  font-weight: 700;
+  transition: all 0.2s;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.bm-auth-top-btn:hover {
+  background: #0062FF;
+  color: #FFFFFF;
+  border-color: #0062FF;
+}
+
+.bm-auth-form-title {
+  font-size: 2.2rem;
+  font-weight: 900;
+  color: #0A1E3F;
+  margin-bottom: 8px;
+  letter-spacing: -0.02em;
+}
+
+.bm-auth-form-sub {
+  font-size: 0.9375rem;
+  color: #64748B;
+  margin-bottom: 24px;
+}
+
+/* 3 Role Selector Tabs */
+.bm-auth-role-tabs-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-bottom: 28px;
+}
+
+.bm-auth-role-card {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 14px;
+  border: 1.5px solid #E2E8F0;
+  border-radius: 12px;
+  background: #FFFFFF;
+  cursor: pointer;
+  transition: all 0.2s;
+  text-align: left;
+}
+
+.bm-auth-role-card:hover {
+  border-color: #B8D4FE;
+  background: #F8FAFC;
+}
+
+.bm-auth-role-card.active {
+  border-color: #0062FF;
+  background: #EDF4FE;
+}
+
+.bm-auth-role-card.active.industry {
+  border-color: #059669;
+  background: #ECFDF5;
+}
+
+.bm-auth-role-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+  flex-shrink: 0;
+  background: #F1F5F9;
+  color: #64748B;
+}
+
+.bm-auth-role-card.active .bm-auth-role-icon {
+  background: #0062FF;
+  color: #FFFFFF;
+}
+
+.bm-auth-role-card.active.industry .bm-auth-role-icon {
+  background: #059669;
+  color: #FFFFFF;
+}
+
+.bm-auth-role-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.bm-auth-role-name {
+  font-size: 0.875rem;
+  font-weight: 800;
+  color: #0A1E3F;
+  line-height: 1.2;
+}
+
+.bm-auth-role-tagline {
+  font-size: 0.7rem;
+  color: #64748B;
+}
+
+/* Form Fields Grid */
+.bm-form-grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.bm-form-group {
+  margin-bottom: 18px;
+}
+
+.bm-form-label {
+  display: block;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  color: #0A1E3F;
+  margin-bottom: 6px;
+}
+
+.bm-input-box {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.bm-input-icon {
+  position: absolute;
+  left: 14px;
+  color: #94A3B8;
+  font-size: 1.1rem;
+  pointer-events: none;
+}
+
+.bm-input-field, .bm-select-field {
+  width: 100%;
+  padding: 12px 14px 12px 42px;
+  border: 1px solid #CBD5E1;
+  border-radius: 10px;
+  font-size: 0.875rem;
+  color: #0A1E3F;
+  background: #FFFFFF;
+  outline: none;
+  transition: all 0.2s;
+}
+
+.bm-input-field:focus, .bm-select-field:focus {
+  border-color: #0062FF;
+  box-shadow: 0 0 0 3px rgba(0, 98, 255, 0.12);
+}
+
+.bm-select-field {
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke='%2364748b'%3E%3Cpath stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M19 9l-7 7-7-7'%3E%3C/path%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 14px center;
+  background-size: 16px;
+  padding-right: 38px;
+}
+
+.bm-eye-toggle {
+  position: absolute;
+  right: 14px;
+  background: none;
+  border: none;
+  color: #94A3B8;
+  font-size: 1.1rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  padding: 0;
+}
+
+.bm-eye-toggle:hover {
+  color: #0A1E3F;
+}
+
+/* Checkbox Row */
+.bm-terms-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+  font-size: 0.8125rem;
+  color: #475569;
+}
+
+.bm-terms-row a, .bm-terms-row span.link {
+  color: #0062FF;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+/* Submit Button */
+.bm-auth-submit-btn {
+  width: 100%;
+  padding: 13px;
+  background: #0062FF;
+  color: #FFFFFF;
+  border-radius: 10px;
+  font-size: 0.9375rem;
+  font-weight: 800;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: all 0.2s;
+  box-shadow: 0 4px 14px rgba(0, 98, 255, 0.25);
+}
+
+.bm-auth-submit-btn:hover {
+  background: #004ECC;
+  transform: translateY(-1px);
+}
+
+.bm-auth-submit-btn.industry-btn {
+  background: #059669;
+  box-shadow: 0 4px 14px rgba(5, 150, 105, 0.25);
+}
+
+.bm-auth-submit-btn.industry-btn:hover {
+  background: #047857;
+}
+
+/* OR Divider */
+.bm-auth-or-divider {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  margin: 22px 0 16px 0;
+  color: #94A3B8;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.bm-auth-or-divider::before,
+.bm-auth-or-divider::after {
+  content: '';
+  flex: 1;
+  border-bottom: 1px solid #E2E8F0;
+}
+
+.bm-auth-or-divider span {
+  padding: 0 14px;
+}
+
+/* Google Sign In Button */
+.bm-google-auth-btn {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 11px 16px;
+  border: 1px solid #CBD5E1;
+  border-radius: 10px;
+  background: #FFFFFF;
+  color: #0A1E3F;
+  font-size: 0.875rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+}
+
+.bm-google-auth-btn:hover {
+  background: #F8FAFC;
+  border-color: #94A3B8;
+  transform: translateY(-1px);
+}
+
+/* Data Safety Footer Note */
+.bm-auth-safety-note {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  margin-top: 24px;
+  font-size: 0.75rem;
+  color: #64748B;
+  text-align: center;
+}
+
+/* Error message */
+.bm-auth-error-box {
+  background: #FFF1F2;
+  border: 1px solid #FECDD3;
+  color: #BE123C;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-size: 0.8125rem;
+  margin-bottom: 16px;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .bm-auth-page { flex-direction: column; }
+  .bm-auth-left { border-right: none; border-bottom: 1px solid #E2E8F0; padding: 36px 24px; }
+  .bm-auth-right { padding: 36px 24px; }
+  .bm-form-grid-2 { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 640px) {
+  .bm-auth-role-tabs-grid { grid-template-columns: 1fr; }
+  .bm-auth-stats-bar { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+}

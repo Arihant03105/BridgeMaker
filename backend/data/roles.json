@@ -1,0 +1,203 @@
+[
+    {
+        "role": "AI Engineer",
+        "requiredSkills": [
+            "Python",
+            "Machine Learning",
+            "Deep Learning",
+            "TensorFlow",
+            "PyTorch",
+            "Data Structures",
+            "Algorithms",
+            "Linear Algebra",
+            "Probability"
+        ],
+        "preferredSkills": [
+            "Natural Language Processing",
+            "Computer Vision",
+            "Docker",
+            "AWS",
+            "GCP",
+            "Azure",
+            "MLOps",
+            "Hugging Face Transformers"
+        ]
+    },
+    {
+        "role": "Data Scientist",
+        "requiredSkills": [
+            "Python",
+            "Statistics",
+            "Probability",
+            "SQL",
+            "Machine Learning",
+            "Pandas",
+            "NumPy",
+            "Data Visualization"
+        ],
+        "preferredSkills": [
+            "Power BI",
+            "Tableau",
+            "A/B Testing",
+            "Deep Learning",
+            "Big Data",
+            "Spark",
+            "R Programming",
+            "Storytelling with Data"
+        ]
+    },
+    {
+        "role": "Backend Developer",
+        "requiredSkills": [
+            "Java",
+            "Python",
+            "Node.js",
+            "Data Structures",
+            "Algorithms",
+            "REST API Development",
+            "SQL",
+            "Database Management",
+            "Git",
+            "Version Control"
+        ],
+        "preferredSkills": [
+            "Spring Boot",
+            "Express.js",
+            "Django",
+            "Docker",
+            "Microservices Architecture",
+            "Redis",
+            "AWS",
+            "Azure",
+            "System Design"
+        ]
+    },
+    {
+        "role": "Frontend Developer",
+        "requiredSkills": [
+            "HTML5",
+            "CSS3",
+            "JavaScript",
+            "React",
+            "REST API Integration",
+            "Git",
+            "Responsive Design"
+        ],
+        "preferredSkills": [
+            "TypeScript",
+            "Vue",
+            "Angular",
+            "Node.js",
+            "Tailwind CSS",
+            "Webpack",
+            "Testing",
+            "Figma"
+        ]
+    },
+    {
+        "role": "Software Developer",
+        "requiredSkills": [
+            "JavaScript",
+            "React",
+            "Node.js",
+            "SQL",
+            "Data Structures",
+            "Algorithms",
+            "Git",
+            "REST API Development"
+        ],
+        "preferredSkills": [
+            "TypeScript",
+            "Docker",
+            "AWS",
+            "System Design",
+            "Testing",
+            "CI/CD",
+            "MongoDB"
+        ]
+    },
+    {
+        "role": "Data Analyst",
+        "requiredSkills": [
+            "Excel",
+            "SQL",
+            "Statistics",
+            "Data Visualization",
+            "Power BI",
+            "Tableau",
+            "Python",
+            "R Programming"
+        ],
+        "preferredSkills": [
+            "Google Analytics",
+            "A/B Testing",
+            "Big Data",
+            "Dashboard Storytelling"
+        ]
+    },
+    {
+        "role": "Machine Learning Engineer",
+        "requiredSkills": [
+            "Python",
+            "Machine Learning",
+            "Scikit-learn",
+            "Feature Engineering",
+            "Data Structures",
+            "Algorithms"
+        ],
+        "preferredSkills": [
+            "TensorFlow",
+            "PyTorch",
+            "MLOps",
+            "Docker",
+            "CI/CD",
+            "AWS",
+            "GCP",
+            "FastAPI",
+            "Model Deployment"
+        ]
+    },
+    {
+        "role": "Web Developer",
+        "requiredSkills": [
+            "HTML5",
+            "CSS3",
+            "JavaScript",
+            "React",
+            "REST API Integration",
+            "Git"
+        ],
+        "preferredSkills": [
+            "Node.js",
+            "MongoDB",
+            "SQL",
+            "TypeScript",
+            "Responsive Design",
+            "AWS",
+            "Docker"
+        ]
+    },
+    {
+        "role": "DevOps Engineer",
+        "requiredSkills": [
+            "Linux",
+            "Docker",
+            "Kubernetes",
+            "CI/CD",
+            "AWS",
+            "Git",
+            "Bash Scripting",
+            "Networking"
+        ],
+        "preferredSkills": [
+            "Terraform",
+            "Ansible",
+            "GCP",
+            "Azure",
+            "Prometheus",
+            "Grafana",
+            "Jenkins",
+            "Python"
+        ]
+    }
+]

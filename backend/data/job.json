@@ -1,0 +1,150 @@
+[
+    {
+        "id": "JOB3001",
+        "company": "NeuralArc AI Labs",
+        "title": "Associate AI Engineer",
+        "description": "Join our applied AI team to build, train, and deploy machine learning and deep learning models for enterprise document intelligence products. You will collaborate with senior engineers to move models from research to production.",
+        "requiredSkills": [
+            "Python",
+            "Machine Learning",
+            "Deep Learning",
+            "TensorFlow",
+            "PyTorch",
+            "Data Structures",
+            "Algorithms"
+        ],
+        "preferredSkills": [
+            "Natural Language Processing",
+            "Computer Vision",
+            "Docker",
+            "AWS"
+        ],
+        "location": "Bengaluru, India (Hybrid)",
+        "salaryForFresher": "INR 8,00,000 - 10,00,000 per annum",
+        "workingHours": "9:30 AM - 6:30 PM, Monday to Friday",
+        "jobType": "Full-time"
+    },
+    {
+        "id": "JOB3002",
+        "company": "Quantify Analytics",
+        "title": "Junior Data Scientist",
+        "description": "Work with the data science team to build predictive models, run statistical analysis, and generate actionable insights from customer and business data to support decision-making.",
+        "requiredSkills": [
+            "Python",
+            "Statistics",
+            "SQL",
+            "Machine Learning",
+            "Pandas",
+            "NumPy",
+            "Data Visualization"
+        ],
+        "preferredSkills": [
+            "Power BI",
+            "A/B Testing",
+            "R Programming",
+            "Spark"
+        ],
+        "location": "Pune, India (On-site)",
+        "salaryForFresher": "INR 6,00,000 - 8,00,000 per annum",
+        "workingHours": "9:00 AM - 6:00 PM, Monday to Friday",
+        "jobType": "Full-time"
+    },
+    {
+        "id": "JOB3003",
+        "company": "CoreStack Systems",
+        "title": "Backend Developer - I",
+        "description": "Design, develop, and maintain scalable backend services and APIs for our SaaS platform. Collaborate with cross-functional teams to ship reliable, well-tested code in an agile environment.",
+        "requiredSkills": [
+            "Java",
+            "Data Structures",
+            "Algorithms",
+            "REST API Development",
+            "SQL",
+            "Git",
+            "Version Control"
+        ],
+        "preferredSkills": [
+            "Spring Boot",
+            "Docker",
+            "Redis",
+            "System Design",
+            "AWS"
+        ],
+        "location": "Hyderabad, India (On-site)",
+        "salaryForFresher": "INR 6,50,000 - 9,00,000 per annum",
+        "workingHours": "10:00 AM - 7:00 PM, Monday to Friday",
+        "jobType": "Full-time"
+    },
+    {
+        "id": "JOB3004",
+        "company": "Insight Metrics Pvt. Ltd.",
+        "title": "Data Analyst - Entry Level",
+        "description": "Analyze business, sales, and operations data to identify trends and build dashboards that support leadership decision-making. Work closely with business teams to translate requirements into reports.",
+        "requiredSkills": [
+            "Excel",
+            "SQL",
+            "Statistics",
+            "Data Visualization",
+            "Power BI"
+        ],
+        "preferredSkills": [
+            "Tableau",
+            "Google Analytics",
+            "Python",
+            "R Programming"
+        ],
+        "location": "Remote",
+        "salaryForFresher": "INR 4,00,000 - 5,50,000 per annum",
+        "workingHours": "9:30 AM - 6:30 PM, Monday to Friday",
+        "jobType": "Full-time"
+    },
+    {
+        "id": "JOB3005",
+        "company": "VisionEdge Robotics",
+        "title": "Machine Learning Engineer - Fresher",
+        "description": "Join our perception team to develop, train, and deploy machine learning models for object detection and tracking systems used in robotics applications.",
+        "requiredSkills": [
+            "Python",
+            "Machine Learning",
+            "Scikit-learn",
+            "Feature Engineering",
+            "Data Structures",
+            "Algorithms"
+        ],
+        "preferredSkills": [
+            "TensorFlow",
+            "Docker",
+            "Flask",
+            "Model Deployment",
+            "MLOps"
+        ],
+        "location": "Chennai, India (Hybrid)",
+        "salaryForFresher": "INR 7,00,000 - 9,50,000 per annum",
+        "workingHours": "9:00 AM - 6:00 PM, Monday to Friday",
+        "jobType": "Full-time"
+    },
+    {
+        "id": "JOB3006",
+        "company": "Webnova Studio",
+        "title": "Junior Web Developer",
+        "description": "Build and maintain responsive user interfaces and integrate REST APIs for customer-facing web applications, following modern frontend and backend development practices.",
+        "requiredSkills": [
+            "HTML",
+            "CSS",
+            "JavaScript",
+            "React",
+            "Git",
+            "Version Control"
+        ],
+        "preferredSkills": [
+            "Node.js",
+            "TypeScript",
+            "MongoDB",
+            "Responsive Design"
+        ],
+        "location": "Remote",
+        "salaryForFresher": "INR 3,50,000 - 5,00,000 per annum",
+        "workingHours": "10:00 AM - 7:00 PM, Monday to Friday",
+        "jobType": "Full-time"
+    }
+]

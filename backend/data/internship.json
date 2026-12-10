@@ -1,0 +1,136 @@
+[
+    {
+        "id": "INT2001",
+        "company": "NeuralArc AI Labs",
+        "title": "AI Engineer Intern",
+        "description": "Work with the applied AI team to build and fine-tune deep learning models for a document intelligence product. Involves data preprocessing, model training, and deploying inference pipelines with the engineering team.",
+        "requiredSkills": [
+            "Python",
+            "Machine Learning",
+            "Deep Learning",
+            "TensorFlow",
+            "PyTorch"
+        ],
+        "preferredSkills": [
+            "Natural Language Processing",
+            "Docker",
+            "AWS",
+            "Hugging Face Transformers"
+        ],
+        "duration": "6 months",
+        "location": "Bengaluru, India (Hybrid)",
+        "isPaid": true,
+        "stipend": "INR 35,000/month"
+    },
+    {
+        "id": "INT2002",
+        "company": "Quantify Analytics",
+        "title": "Data Science Intern",
+        "description": "Assist the data science team in building predictive models for customer analytics use cases. Includes exploratory data analysis, feature engineering, and presenting insights to business stakeholders.",
+        "requiredSkills": [
+            "Python",
+            "Statistics",
+            "SQL",
+            "Machine Learning",
+            "Pandas"
+        ],
+        "preferredSkills": [
+            "Power BI",
+            "A/B Testing",
+            "R Programming",
+            "Spark"
+        ],
+        "duration": "3 months",
+        "location": "Pune, India (On-site)",
+        "isPaid": true,
+        "stipend": "INR 20,000/month"
+    },
+    {
+        "id": "INT2003",
+        "company": "CoreStack Systems",
+        "title": "Backend Developer Intern",
+        "description": "Contribute to building and maintaining scalable backend services for a SaaS platform. Work on API development, database design, and performance optimization alongside senior engineers.",
+        "requiredSkills": [
+            "Java",
+            "Data Structures",
+            "Algorithms",
+            "REST API Development",
+            "SQL"
+        ],
+        "preferredSkills": [
+            "Spring Boot",
+            "Docker",
+            "Redis",
+            "System Design"
+        ],
+        "duration": "6 months",
+        "location": "Hyderabad, India (On-site)",
+        "isPaid": true,
+        "stipend": "INR 25,000/month"
+    },
+    {
+        "id": "INT2004",
+        "company": "Insight Metrics Pvt. Ltd.",
+        "title": "Data Analyst Intern",
+        "description": "Support the analytics team in analyzing sales and operations data, building dashboards, and generating weekly business reports for leadership review.",
+        "requiredSkills": [
+            "Excel",
+            "SQL",
+            "Statistics",
+            "Data Visualization"
+        ],
+        "preferredSkills": [
+            "Tableau",
+            "Google Analytics",
+            "Python"
+        ],
+        "duration": "2 months",
+        "location": "Remote",
+        "isPaid": true,
+        "stipend": "INR 12,000/month"
+    },
+    {
+        "id": "INT2005",
+        "company": "VisionEdge Robotics",
+        "title": "Machine Learning Engineer Intern",
+        "description": "Join the perception team to develop and optimize machine learning models for object detection systems, and support deployment of models into production pipelines.",
+        "requiredSkills": [
+            "Python",
+            "Machine Learning",
+            "Scikit-learn",
+            "Feature Engineering"
+        ],
+        "preferredSkills": [
+            "TensorFlow",
+            "Docker",
+            "Flask",
+            "Model Deployment"
+        ],
+        "duration": "6 months",
+        "location": "Chennai, India (Hybrid)",
+        "isPaid": true,
+        "stipend": "INR 30,000/month"
+    },
+    {
+        "id": "INT2006",
+        "company": "Webnova Studio",
+        "title": "Web Developer Intern",
+        "description": "Work with the product team to build responsive user interfaces and integrate REST APIs for a customer-facing web application, following modern frontend development practices.",
+        "requiredSkills": [
+            "HTML",
+            "CSS",
+            "JavaScript",
+            "React"
+        ],
+        "preferredSkills": [
+            "Node.js",
+            "TypeScript",
+            "MongoDB",
+            "Responsive Design"
+        ],
+        "duration": "3 months",
+        "location": "Remote",
+        "isPaid": false,
+        "stipend": null
+    }
+]

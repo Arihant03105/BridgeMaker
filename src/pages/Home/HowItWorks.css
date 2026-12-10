@@ -1,0 +1,463 @@
+/* How It Works & Portal Cards & Impact Banner Styles */
+
+.bm-how-it-works-section {
+  padding: 60px 0;
+  background: #FFFFFF;
+}
+
+.bm-steps-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  margin-top: 40px;
+}
+
+.bm-step-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  max-width: 220px;
+  flex: 1;
+  z-index: 2;
+  transition: transform var(--transition-normal);
+}
+
+.bm-step-card:hover {
+  transform: translateY(-4px);
+}
+
+.bm-step-circle {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.75rem;
+  margin-bottom: 18px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+  transition: all var(--transition-fast);
+}
+
+.bm-step-circle.step-1 {
+  background: #DCECFE;
+  color: #0062FF;
+}
+
+.bm-step-circle.step-2 {
+  background: #D1FAE5;
+  color: #059669;
+}
+
+.bm-step-circle.step-3 {
+  background: #EDE9FE;
+  color: #7C3AED;
+}
+
+.bm-step-circle.step-4 {
+  background: #FFEDD5;
+  color: #EA580C;
+}
+
+.bm-step-card:hover .bm-step-circle {
+  transform: scale(1.08);
+}
+
+.bm-step-title {
+  font-family: var(--font-heading);
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: #0A1E3F;
+  margin-bottom: 6px;
+}
+
+.bm-step-desc {
+  font-size: 0.8125rem;
+  color: #64748B;
+  line-height: 1.45;
+}
+
+.bm-step-arrow {
+  color: #CBD5E1;
+  font-size: 1.4rem;
+  margin: 0 10px;
+  margin-bottom: 30px;
+}
+
+/* ==========================================================================
+   Portal Cards Section ("Built for Every Learner and Leader")
+   ========================================================================== */
+
+.bm-portals-section {
+  padding: 60px 0 70px 0;
+  background: #F8FAFC;
+}
+
+.bm-portals-header-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 36px;
+}
+
+.bm-portals-main-title {
+  font-size: 2rem;
+  font-weight: 800;
+  color: #0A1E3F;
+}
+
+.bm-explore-portals-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.9375rem;
+  font-weight: 700;
+  color: #0062FF;
+  transition: all var(--transition-fast);
+}
+
+.bm-explore-portals-link:hover {
+  gap: 10px;
+  color: #004ECC;
+}
+
+.bm-portals-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.bm-portal-card {
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: var(--radius-xl);
+  padding: 28px 24px 20px 24px;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(11, 30, 61, 0.05);
+  transition: all var(--transition-smooth);
+}
+
+.bm-portal-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 36px -4px rgba(11, 30, 61, 0.12);
+  border-color: #BFDBFE;
+}
+
+/* Portal top header */
+.bm-portal-top {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.bm-portal-icon-wrapper {
+  width: 52px;
+  height: 52px;
+  border-radius: var(--radius-lg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  flex-shrink: 0;
+}
+
+.bm-portal-icon-wrapper.student {
+  background: #DCECFE;
+  color: #0062FF;
+}
+
+.bm-portal-icon-wrapper.academic {
+  background: #EDE9FE;
+  color: #7C3AED;
+}
+
+.bm-portal-icon-wrapper.industry {
+  background: #FEF3C7;
+  color: #D97706;
+}
+
+.bm-portal-heading {
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: #0A1E3F;
+  margin-bottom: 4px;
+}
+
+.bm-portal-subtext {
+  font-size: 0.8125rem;
+  color: #64748B;
+  line-height: 1.4;
+}
+
+/* Features checklist inside portal card */
+.bm-portal-checklist {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 12px 0 20px 0;
+  flex: 1;
+}
+
+.bm-portal-check-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #334155;
+}
+
+.bm-check-icon {
+  font-size: 1rem;
+}
+
+.bm-check-icon.student {
+  color: #0062FF;
+}
+
+.bm-check-icon.academic {
+  color: #7C3AED;
+}
+
+.bm-check-icon.industry {
+  color: #D97706;
+}
+
+/* Bottom area of card with arrow button and person portrait */
+.bm-portal-bottom-row {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  position: relative;
+  min-height: 140px;
+  margin-top: auto;
+}
+
+.bm-portal-arrow-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1.5px solid #CBD5E1;
+  background: #FFFFFF;
+  color: #0A1E3F;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+  transition: all var(--transition-fast);
+  margin-bottom: 12px;
+}
+
+.bm-portal-card:hover .bm-portal-arrow-btn {
+  background: #0062FF;
+  border-color: #0062FF;
+  color: #FFFFFF;
+  transform: translateX(4px);
+}
+
+.bm-portal-card-img-wrapper {
+  position: absolute;
+  right: -10px;
+  bottom: -20px;
+  width: 170px;
+  height: 170px;
+  border-radius: 50% 50% 0 0;
+  overflow: hidden;
+}
+
+.bm-portal-card-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+}
+
+/* ==========================================================================
+   Impact Banner Styles ("Together, We Are Building Impact")
+   ========================================================================== */
+
+.bm-impact-banner-section {
+  padding: 0 0 60px 0;
+  background: #F8FAFC;
+}
+
+.bm-impact-banner {
+  background: #EDF4FE;
+  border: 1px solid #D5E5F9;
+  border-radius: var(--radius-xl);
+  padding: 28px 36px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 6px 20px rgba(11, 30, 61, 0.05);
+}
+
+.bm-impact-left {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  flex: 1.2;
+}
+
+.bm-impact-heading {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: #0A1E3F;
+}
+
+.bm-impact-stats-row {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.bm-impact-stat-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.bm-impact-stat-icon {
+  font-size: 1.25rem;
+  color: #0062FF;
+}
+
+.bm-impact-stat-val {
+  font-family: var(--font-heading);
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: #0A1E3F;
+}
+
+.bm-impact-stat-lbl {
+  font-size: 0.8125rem;
+  color: #64748B;
+  margin-left: 2px;
+}
+
+/* Center Divider & Statement */
+.bm-impact-middle {
+  padding: 0 24px;
+  border-left: 1px solid #D0E2FF;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  flex: 1;
+}
+
+.bm-impact-quote-line {
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: #334155;
+  line-height: 1.4;
+}
+
+.bm-impact-quote-line.highlight {
+  color: #0062FF;
+}
+
+/* Right Action with Campus Image */
+.bm-impact-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex: 1;
+  justify-content: flex-end;
+}
+
+.bm-impact-campus-img {
+  width: 130px;
+  height: 70px;
+  border-radius: var(--radius-md);
+  object-fit: cover;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.bm-impact-cta-btn {
+  padding: 12px 22px;
+  background: #FFFFFF;
+  border: 1px solid #CBD5E1;
+  border-radius: var(--radius-full);
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: #0A1E3F;
+  box-shadow: 0 4px 12px rgba(11, 30, 61, 0.06);
+  transition: all var(--transition-fast);
+  white-space: nowrap;
+}
+
+.bm-impact-cta-btn:hover {
+  border-color: #0062FF;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(0, 98, 255, 0.15);
+}
+
+.bm-impact-cta-circle {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: #0062FF;
+  color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1024px) {
+  .bm-steps-container {
+    flex-wrap: wrap;
+    gap: 24px;
+    justify-content: center;
+  }
+  .bm-step-arrow {
+    display: none;
+  }
+  .bm-portals-grid {
+    grid-template-columns: 1fr;
+  }
+  .bm-impact-banner {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 24px;
+  }
+  .bm-impact-middle {
+    border-left: none;
+    border-top: 1px solid #D0E2FF;
+    padding: 16px 0;
+    width: 100%;
+  }
+  .bm-impact-right {
+    width: 100%;
+    justify-content: space-between;
+  }
+}
+
+@media (max-width: 640px) {
+  .bm-step-card {
+    max-width: 100%;
+  }
+  .bm-impact-stats-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+  .bm-impact-campus-img {
+    display: none;
+  }
+}

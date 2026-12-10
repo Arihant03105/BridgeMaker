@@ -1,0 +1,141 @@
+/* Footer Styles */
+
+.bm-footer {
+  background: #0B1E3D;
+  color: #F8FAFC;
+  padding: 70px 0 30px 0;
+  border-top: 1px solid #1E293B;
+  position: relative;
+}
+
+.bm-footer-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1fr 1fr;
+  gap: 40px;
+  margin-bottom: 50px;
+}
+
+.bm-footer-brand {
+  display: flex;
+  flex-direction: column;
+}
+
+.bm-footer-tagline {
+  font-size: 0.9375rem;
+  color: #94A3B8;
+  line-height: 1.6;
+  margin: 18px 0 24px 0;
+  max-width: 320px;
+}
+
+.bm-footer-socials {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.bm-footer-social-link {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: #1E293B;
+  color: #94A3B8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+  transition: all var(--transition-fast);
+  border: 1px solid #334155;
+}
+
+.bm-footer-social-link:hover {
+  background: #0062FF;
+  color: #FFFFFF;
+  border-color: #0062FF;
+  transform: translateY(-2px);
+}
+
+.bm-footer-col {
+  display: flex;
+  flex-direction: column;
+}
+
+.bm-footer-heading {
+  font-family: var(--font-heading);
+  font-size: 1rem;
+  font-weight: 800;
+  color: #FFFFFF;
+  margin-bottom: 20px;
+  letter-spacing: 0.02em;
+}
+
+.bm-footer-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.bm-footer-link {
+  font-size: 0.875rem;
+  color: #94A3B8;
+  transition: all var(--transition-fast);
+  cursor: pointer;
+}
+
+.bm-footer-link:hover {
+  color: #60A5FA;
+  transform: translateX(3px);
+  display: inline-block;
+}
+
+.bm-footer-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 30px;
+  border-top: 1px solid rgba(148, 163, 184, 0.15);
+  font-size: 0.8125rem;
+  color: #64748B;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.bm-footer-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.8125rem;
+  color: #34D399;
+}
+
+.bm-status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #34D399;
+  box-shadow: 0 0 8px #34D399;
+}
+
+@media (max-width: 1024px) {
+  .bm-footer-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .bm-footer-brand {
+    grid-column: span 3;
+  }
+}
+
+@media (max-width: 640px) {
+  .bm-footer-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+  .bm-footer-brand {
+    grid-column: span 1;
+  }
+  .bm-footer-bottom {
+    flex-direction: column;
+    text-align: center;
+  }
+}
